@@ -3,7 +3,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import { getCollection, render } from "astro:content";
 import { C, F, R } from "../../lib/theme.js";
 import { SITE, LINKS } from "../../lib/site.js";
-import { clip, breadcrumbJsonLd, faqJsonLd } from "../../lib/seo.js";
+import { clip, breadcrumbJsonLd } from "../../lib/seo.js";
 import { pad } from "../../components/SkillGrid.jsx";
 import { existsSync } from "node:fs";
 
@@ -38,7 +38,7 @@ const ld = {
 };
 ---
 <BaseLayout title={`${a.title} | EXL Cloud Articles`} description={clip(a.excerpt)} canonical={a.canonical} ogType="article" ogImage={hasImg ? img : undefined}
-  jsonLd={[ld, breadcrumbJsonLd([["Home", "/"], ["Articles", "/articles"], [a.title, `/articles/${article.id}`]]), ...(a.faq.length ? [faqJsonLd(a.faq)] : [])]}>
+  jsonLd={[ld, breadcrumbJsonLd([["Home", "/"], ["Articles", "/articles"], [a.title, `/articles/${article.id}`]])]}>
   <section style={{ background: `linear-gradient(170deg, ${C.dark}, ${C.pri})`, padding: "80px 24px 50px" }}>
     <div style={{ maxWidth: "800px", margin: "0 auto" }}>
       <a href="/articles" style={{ fontFamily: F, fontSize: "14px", color: C.mint, display: "inline-flex", alignItems: "center", gap: "8px", marginBottom: "28px" }}>← Back to Articles</a>
@@ -62,17 +62,6 @@ const ld = {
         <p style={{ fontFamily: F, fontSize: "15px", color: C.gD, lineHeight: 1.7, margin: 0 }}>{a.excerpt}</p>
       </div>
       <div class="article-body"><Content /></div>
-      {a.faq.length > 0 && (
-        <section class="article-body article-faq" aria-labelledby="faq-heading">
-          <h2 id="faq-heading">Frequently asked questions</h2>
-          {a.faq.map(({ q, a: ans }) => (
-            <div class="faq-item">
-              <h3>{q}</h3>
-              <p>{ans}</p>
-            </div>
-          ))}
-        </section>
-      )}
       {skills.length > 0 && (
         <aside style={{ marginTop: "40px", borderTop: `1px solid ${C.gL}`, paddingTop: "28px" }}>
           <h2 style={{ fontFamily: F, fontSize: "18px", fontWeight: 800, color: C.dark, margin: "0 0 14px" }}>Skills in this article</h2>

@@ -7,43 +7,22 @@ tags: ["EXL Cloud", "Gen 3", "Financial Modelling", "Reporting", "AI"]
 heroType: "trending"
 kind: "product"
 skills: [1, 2, 10, 14, 21]
-faq:
-  - q: "What is EXL Cloud Gen 3?"
-    a: "EXL Cloud Gen 3 is the third generation of the EXL Cloud workbook library for Xero and Excel. It keeps the Gen 2 structure and standards, and adds explainability to every workbook: a Mechanic Sheet that shows how each number is built, a glossary, switchable validation checks that can stop a bad data pull, a formula-level build record, and the relevant AI skills listed on each Instructions sheet."
-  - q: "What is the difference between EXL Cloud Gen 2 and Gen 3?"
-    a: "Gen 2 standardised the library: consistent Instructions sheets, navigation, formatting, formula notes and validation checks rolled up to one status. Gen 3 builds on that by making each workbook explain itself. It adds the Mechanic Sheet, an acronym glossary, per-check Enabled toggles with PASS, FAIL and warning states, checks that stop a data pull when settings are wrong, and a Formula Map of every formula."
-  - q: "What is a Mechanic Sheet in an EXL Cloud workbook?"
-    a: "A Mechanic Sheet is a read-only sheet that explains how the workbook works in plain English. It shows the logic flow from settings to raw data, calculation engines, reports and validation, defines every acronym used, walks through each engine with the cell references that build each number, and lists which validation check protects each stage. It is the first place to look when a number needs explaining."
-  - q: "Which workbooks are in the EXL Cloud library?"
-    a: "The library covers three areas. Reporting and FP&A includes the Performance Pack, Positions & Returns, Insights dashboards and the Consolidation Template. Modelling includes the 3-Way Driver-Based Financial Model, cash flow and profit scenario models, the Weekly Cash Flow Model and the Human Capital Model. Financial control automation includes the Financial Control Master Toolkit, data push workbooks and bookkeeping tools."
-  - q: "Do EXL Cloud workbooks work without the AI skills?"
-    a: "Yes. Every workbook is a complete Excel solution on its own: it pulls from Xero, calculates with standard Excel formulas and validates its own results. The AI skills are optional. They run through the Claude add-in for Excel and extend a workbook, for example by writing commentary, building variance analysis, adding checks or benchmarking a model against best practice."
 ---
+**The short answer:** Gen 3 is the latest generation of the EXL Cloud workbook library for Xero. Every workbook now explains itself: a Mechanic Sheet that traces each number, a glossary, validation checks you can switch on and off, a build record of every formula, and the AI skills that suit that workbook listed on its Instructions sheet.
 
 The first generation of EXL Cloud workbooks did one job each. Pull the P&L. Build a performance report. Run a 12-month cash flow scenario. They worked, but each one had its own layout, and the person who built it was often the only person who could explain it.
 
 Gen 2 fixed the consistency problem. Gen 3 fixes the explanation problem. That matters more now that AI helps build and extend models, because a model you can't explain is a model you can't sign off.
 
-<div class="key-terms">
-<h2>Key terms</h2>
-<dl>
-<dt>Generation (Gen)</dt><dd>A version of the whole EXL Cloud workbook library built to one common standard: Gen 1, Gen 2 or Gen 3.</dd>
-<dt>Master Control</dt><dd>The settings sheet in every workbook: end date, periods, currency, accounting basis, tracking categories and the Xero organisations to pull.</dd>
-<dt>Mechanic Sheet</dt><dd>A read-only sheet that explains, engine by engine, how each number in the workbook is built and which check protects it.</dd>
-<dt>Validation Checks</dt><dd>The sheet of PASS/FAIL tests whose result appears in red at the top of every sheet when anything is wrong.</dd>
-<dt>Formula Map</dt><dd>A build record listing every formula cell in the workbook by sheet and cell.</dd>
-</dl>
-</div>
+## The explainable generation
 
-## What is EXL Cloud Gen 3?
-
-**Gen 3 is the explainable generation of the EXL Cloud library.** It keeps everything Gen 2 introduced, including the standard layout, the zero-hardcoding rules and the validation sheet, and adds a layer that tells the user how the workbook works, what every term means, and whether the numbers can be trusted today.
+Gen 3 is the explainable generation of the EXL Cloud library. It keeps everything Gen 2 introduced, including the standard layout, the zero-hardcoding rules and the validation sheet, and adds a layer that tells the user how the workbook works, what every term means, and whether the numbers can be trusted today.
 
 The library itself is organised around three jobs finance teams do every month: reporting and FP&A, modelling, and financial control.
 
-## How have the workbooks changed from Gen 1 to Gen 3?
+## Gen 1 to Gen 3 at a glance
 
-**Each generation added a layer: Gen 1 the outputs, Gen 2 the standards, Gen 3 the explanation.**
+Each generation added a layer: Gen 1 the outputs, Gen 2 the standards, Gen 3 the explanation.
 
 | Feature | Gen 1 | Gen 2 | Gen 3 |
 |---|---|---|---|
@@ -56,9 +35,9 @@ The library itself is organised around three jobs finance teams do every month: 
 
 The Gen 2 standards are covered in [Zero Hardcoding: The EXL Cloud Standard for Driver-Based 3-Way Models](/articles/zero-hardcoding-driver-based-3-way-model-standards). The rest of this article covers what Gen 3 adds.
 
-## What is a Mechanic Sheet and why does every workbook have one?
+## The Mechanic Sheet: every workbook explains itself
 
-**A Mechanic Sheet is the workbook's own manual, written for the person who has to explain a number.** It sits second in every Gen 3 workbook, straight after the Instructions sheet, and is read-only.
+A Mechanic Sheet is the workbook's own manual, written for the person who has to explain a number. It sits second in every Gen 3 workbook, straight after the Instructions sheet, and is read-only.
 
 Each Mechanic Sheet follows the same structure:
 
@@ -70,9 +49,9 @@ Each Mechanic Sheet follows the same structure:
 
 The test I use is simple. If a director points at a number in a board pack, can the analyst explain it in under a minute without opening the formula bar? With a Mechanic Sheet, they read the answer off the page.
 
-## How do validation checks work in Gen 3?
+## Validation checks you can switch on and off
 
-**Every check returns a flag, the flags roll up to one error count, and the error message appears in red at the top of every sheet.** A blank alert line means every enabled check has passed.
+Every check returns a flag, the flags roll up to one error count, and the error message appears in red at the top of every sheet. A blank alert line means every enabled check has passed.
 
 Gen 3 adds three refinements:
 
@@ -82,9 +61,9 @@ Gen 3 adds three refinements:
 
 [Skill 10](/skills/anomaly-detection) adds new PASS/FAIL checks to any workbook in the same pattern.
 
-## Which workbooks are in the Gen 3 library?
+## The Gen 3 library
 
-**The library is grouped into three pillars, each with its own workbooks.**
+The library is grouped by the three jobs finance teams do every month, each with its own workbooks.
 
 | Pillar | Workbooks |
 |---|---|
@@ -94,11 +73,11 @@ Gen 3 adds three refinements:
 
 Underneath sit the data pull workbooks: profit and loss, balance sheet and budgets, trial balance, account transactions, invoices and bills, contacts, chart of accounts and FX rates.
 
-Each pillar has its own guide: [multi-entity reporting and FP&A](/articles/multi-entity-reporting-fpa-xero-performance-pack), [the 3-way driver-based model](/articles/three-way-driver-based-financial-model-xero-gen-3) and [financial control automation](/articles/financial-control-automation-xero-excel).
+Each area has its own guide: [multi-entity reporting and FP&A](/articles/multi-entity-reporting-fpa-xero-performance-pack), [the 3-way driver-based model](/articles/three-way-driver-based-financial-model-xero-gen-3) and [financial control automation](/articles/financial-control-automation-xero-excel). Running across all three is [AI enablement](/articles/ai-enablement-finance-claude-skills-deterministic-excel): the Claude skills plus the deterministic Excel (Power Query, LAMBDA, VBA) behind them.
 
-## How do the AI skills fit into Gen 3 workbooks?
+## The right skills, listed in every workbook
 
-**Every Gen 3 Instructions sheet lists the AI skills that suit that workbook, with a download link.** You don't have to work out which of the 20+ skills applies.
+Every Gen 3 Instructions sheet lists the AI skills that suit that workbook, with a download link. You don't have to work out which of the 20+ skills applies.
 
 | Workbook | Skills listed on its Instructions sheet |
 |---|---|
@@ -109,11 +88,31 @@ Each pillar has its own guide: [multi-entity reporting and FP&A](/articles/multi
 
 The skills run through the Claude add-in for Excel. They follow the same standards as the workbooks, which is what makes their output checkable. [Skill 21](/skills/model-best-practice-benchmark) benchmarks a whole model against those standards, and [Skill 14](/skills/change-log-audit-trail) adds the change log and Claude log that record what changed and who, or what, changed it.
 
-## Why does explainability matter more when AI builds models?
+## Why explainability matters more with AI
 
-**Because speed without explanation moves the risk, it doesn't remove it.** AI can extend a model in minutes. The reviewer still has to understand the result, and the board still holds the finance team accountable for it.
+Speed without explanation moves the risk; it doesn't remove it. AI can extend a model in minutes. The reviewer still has to understand the result, and the board still holds the finance team accountable for it.
 
 Gen 3 gives the reviewer three things to work from: the Mechanic Sheet to understand the logic, the Validation Checks to prove it ties, and the Formula Map to see exactly what is in the workbook. That is the same discipline an auditor applies to a ledger, applied to a model.
+
+## Frequently asked questions
+
+### What is EXL Cloud Gen 3?
+
+EXL Cloud Gen 3 is the third generation of the EXL Cloud workbook library for Xero and Excel. It keeps the Gen 2 structure and standards, and adds explainability to every workbook: a Mechanic Sheet that shows how each number is built, a glossary, switchable validation checks that can stop a bad data pull, a formula-level build record, and the relevant AI skills listed on each Instructions sheet.
+
+### What is the difference between EXL Cloud Gen 2 and Gen 3?
+
+Gen 2 standardised the library: consistent Instructions sheets, navigation, formatting, formula notes and validation checks rolled up to one status. Gen 3 builds on that by making each workbook explain itself. It adds the Mechanic Sheet, an acronym glossary, per-check Enabled toggles with PASS, FAIL and warning states, checks that stop a data pull when settings are wrong, and a Formula Map of every formula.
+
+### What is a Mechanic Sheet in an EXL Cloud workbook?
+
+A Mechanic Sheet is a read-only sheet that explains how the workbook works in plain English. It shows the logic flow from settings to raw data, calculation engines, reports and validation, defines every acronym used, walks through each engine with the cell references that build each number, and lists which validation check protects each stage. It is the first place to look when a number needs explaining.
+
+### Which workbooks are in the EXL Cloud library?
+
+The library covers three areas. Reporting and FP&A includes the Performance Pack, Positions & Returns, Insights dashboards and the Consolidation Template. Modelling includes the 3-Way Driver-Based Financial Model, cash flow and profit scenario models, the Weekly Cash Flow Model and the Human Capital Model. Financial control automation includes the Financial Control Master Toolkit, data push workbooks and bookkeeping tools.
+
+**Go deeper:** <a href="https://www.modelcitizn.com/knowledge-hub/blogs/error-checks-excel/" target="_blank" rel="noopener">Error Checks for Excel</a> and <a href="https://www.modelcitizn.com/knowledge-hub/blogs/3-way-financial-modelling/" target="_blank" rel="noopener">3-Way Financial Model: Fundamentals</a> on the Model Citizn Knowledge Hub.
 
 ---
 
