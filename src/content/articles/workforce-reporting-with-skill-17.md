@@ -1,7 +1,7 @@
 ---
 title: "What Is Your Workforce Really Costing? Human Capital Reporting with Skill 17"
 author: "Lance Rubin"
-date: 2026-11-14
+date: 2026-09-29
 excerpt: "Payroll is usually the biggest cost line and the least analysed. Skill 17 turns the payroll data in an EXL Cloud model into a five-section Human Capital executive summary — and tells you where the payroll data itself is incomplete."
 tags: ["AI", "Claude", "EXL Cloud", "Reporting"]
 heroType: "chart"
