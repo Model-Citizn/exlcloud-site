@@ -1,7 +1,7 @@
 ---
 title: "Zero Hardcoding: The EXL Cloud Standard for Driver-Based 3-Way Models"
 author: "Lance Rubin"
-date: 2026-11-14
+date: 2026-11-05
 excerpt: "Blue inputs, black formulas, no numbers typed into calculations, a full three-way reconciliation, a dedicated validation sheet and a change log in every workbook. These are the EXL Cloud modelling standards — and in the age of AI they matter more, not less."
 tags: ["Financial Modelling","Excel","3-Way Model","EXL Cloud"]
 heroType: "flow"

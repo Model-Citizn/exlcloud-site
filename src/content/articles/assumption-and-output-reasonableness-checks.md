@@ -1,7 +1,8 @@
 ---
 title: "Assumption and Output Reasonableness Checks: When the Model Adds Up but Doesn't Make Sense"
 author: "Lance Rubin"
-date: 2026-11-14
+date: 2026-10-20
+updated: 2026-10-30
 excerpt: "A model can balance perfectly and still be wrong. Individually sensible assumptions compound into a hockey stick, the 'worst case' never stresses cash, margins quietly improve every year. Skill 20 tests both the inputs and the outputs against reasonable ranges — and flags what doesn't make sense."
 tags: ["Financial Modelling","AI","Error Checking","Forecasting"]
 heroType: "search"

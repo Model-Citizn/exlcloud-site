@@ -1,7 +1,7 @@
 ---
 title: "How Low Does Cash Go? Weekly Cash Flow Scenarios with Skill 16"
 author: "Lance Rubin"
-date: 2026-11-14
+date: 2026-09-10
 excerpt: "Skill 16 fills the EXL Cloud Weekly Cash Flow model's Scenario Overlay with Base, Best and Worst cases calibrated from your own actuals — then shows the trough, the timing and the spread between cases on one Executive Summary."
 tags: ["Cash Flow", "AI", "Claude", "EXL Cloud"]
 heroType: "trending"

@@ -1,8 +1,8 @@
 ---
 title: "How to Benchmark a Financial Model Against Best Practice"
 author: "Lance Rubin"
-date: 2026-11-14
-updated: 2026-11-14
+date: 2026-10-29
+updated: 2026-11-12
 excerpt: "Most model reviews end with a vague 'looks OK' or a 40-page list of nitpicks. A best-practice benchmark gives you a score, a ranked list of findings, and a costed plan to fix them. Here's how Skill 21 — the Model Best Practice Benchmark — does it."
 tags: ["Financial Modelling","AI","Error Checking","EXL Cloud"]
 heroType: "target"

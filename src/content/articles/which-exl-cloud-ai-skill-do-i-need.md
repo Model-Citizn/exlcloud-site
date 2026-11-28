@@ -1,7 +1,7 @@
 ---
 title: "Which EXL Cloud AI Skill Do I Need? A Quick Guide by Task"
 author: "Lance Rubin"
-date: 2026-11-14
+date: 2026-08-25
 excerpt: "Twenty-plus skills is a lot to remember. This guide maps the job in front of you — clean a data pull, check a model, write commentary, review an inherited workbook — to the EXL Cloud Claude skill built for it."
 tags: ["AI", "Claude", "EXL Cloud"]
 heroType: "search"

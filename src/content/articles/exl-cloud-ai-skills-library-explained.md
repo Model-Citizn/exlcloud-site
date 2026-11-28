@@ -1,7 +1,8 @@
 ---
 title: "The EXL Cloud AI Skills Library: Every Claude Skill Explained"
 author: "Lance Rubin"
-date: 2026-11-14
+date: 2026-07-16
+updated: 2026-11-03
 excerpt: "EXL Cloud now ships 20+ purpose-built Claude AI skills, organised into five tiers — Foundation, Data Infrastructure, Narrative, Augmentation and Advanced Workflows. Here's what each one does, when to use it, and how they fit together inside an Excel workbook connected to Xero."
 tags: ["AI","Claude","EXL Cloud","Financial Modelling"]
 heroType: "grid"

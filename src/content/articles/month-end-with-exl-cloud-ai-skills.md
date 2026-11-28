@@ -1,7 +1,7 @@
 ---
 title: "Month-End with EXL Cloud: From Xero Pull to Board Paper with Claude Skills"
 author: "Lance Rubin"
-date: 2026-11-14
+date: 2026-08-06
 excerpt: "A practical month-end workflow in EXL Cloud: pull actuals from Xero, check the data, test the model, write the commentary and assemble the board paper — using the Claude skills built for each step, in the order they're designed to run."
 tags: ["AI", "Claude", "EXL Cloud", "Reporting"]
 heroType: "flow"
