@@ -112,6 +112,10 @@ export async function llmsFullTxt() {
   for (const a of articles.filter((x) => x.data.kind === "product")) {
     const body = /<(p|h2|h3|ul)[\s>]/i.test(a.body) ? htmlToText(a.body) : mdLinks(a.body.trim());
     out.push(`## ${a.data.title}`, "", `URL: ${U("/articles/" + a.id)}`, `Published: ${a.data.date.toISOString().slice(0, 10)}`, "", body.replace(/^## /gm, "### "), "");
+    if (a.data.faq?.length) {
+      out.push("### Frequently asked questions", "");
+      for (const { q, a: ans } of a.data.faq) out.push(`**${q}**`, ans, "");
+    }
   }
   return out.join("\n");
 }

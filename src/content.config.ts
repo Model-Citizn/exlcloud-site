@@ -29,6 +29,9 @@ const articles = defineCollection({
     originalUrl: z.string().url().optional(),
     /* skill numbers this article is about — shown as links on the article and on those skill pages */
     skills: z.array(z.number().int().min(1)).default([]),
+    /* AEO: question/answer pairs. Rendered as the article's FAQ section AND emitted as FAQPage JSON-LD,
+       so the visible answers and the structured data can never drift apart. Answers: 40–80 words, self-contained. */
+    faq: z.array(z.object({ q: z.string().min(10), a: z.string().min(80) })).default([]),
     draft: z.boolean().default(false),
   }),
 });
