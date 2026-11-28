@@ -11,7 +11,7 @@ skills: [1, 2, 10, 14, 21]
 
 **The short answer:** Gen 1 workbooks were built and checked entirely by people. Gen 2 added AI-written content around that human logic to explain each workbook's purpose, structure and checks, with no AI-built logic. Gen 3, due in Q1 2027, adds AI-built automations, dashboards and logic, plus a Mechanic Sheet and a Human vs AI register that show exactly what was built by whom. Every generation is tested before release, with free ongoing support for any bug or error fix.
 
-Firms and finance teams in Australia, the UK, New Zealand and further afield ask me two questions about AI and our workbooks. Did AI build this? And if it did, how would I know?
+Firms and finance teams ask me two questions about AI and our workbooks. Did AI build this? And if it did, how would I know?
 
 The honest answer depends on the generation, so here it is, generation by generation. Gen 3 answers the second question inside every workbook.
 

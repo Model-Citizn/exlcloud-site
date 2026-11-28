@@ -54,7 +54,7 @@ Each account gets a forecast method, and the detailed schedules handle the lines
 - **Tax:** GST or VAT rate, payment frequency and affected accounts; payroll tax rate and threshold by year (zero where it doesn't apply); corporate tax rate, assessment frequency, and deferred tax assets and liabilities.
 - **Other items:** bad debt provisions, prepayments, deferred revenue recognised over a chosen number of months, and accrued expenses.
 
-The input labels use Australian terms (GST, PAYG, superannuation), but they are rates and timings, so the same inputs cover VAT or sales tax, PAYE or payroll withholding, and pension or retirement contributions for businesses in the UK, New Zealand, the US, South Africa and elsewhere.
+The tax and payroll inputs are rates and timings, so the same inputs cover GST, VAT or sales tax, PAYG or PAYE withholding, and superannuation, pension or retirement contributions, wherever the business operates.
 
 Every input is a blue cell, every calculation is a black formula, and no business number is typed into a calculation. Those standards are set out in [Zero Hardcoding: The EXL Cloud Standard for Driver-Based 3-Way Models](/articles/zero-hardcoding-driver-based-3-way-model-standards).
 

@@ -14,7 +14,7 @@ Month-end for a group on Xero usually looks the same. Export the P&L from entity
 
 I've run this process as a fractional CFO for groups in health-tech and fintech lending, each with several Xero organisations and a board that wants the same pack every month. Most recently, a construction business runs its monthly project and group reporting on it. The Performance Pack is the workbook I built so that process stops being a copy-and-paste exercise. It now sits at the centre of how we deliver monthly reporting.
 
-EXL Cloud is used by accounting and advisory firms and in-house finance teams in Australia, the UK and New Zealand, and further afield in the US and South Africa, in businesses ranging from a dental practice to construction, health-tech and fintech. For a firm, one pack per client file, with the same structure every month, is what turns monthly reporting into a repeatable service.
+EXL Cloud is used by accounting and advisory firms and in-house finance teams in Australia, New Zealand, South Africa, the UK and the US, in businesses ranging from a dental practice to construction, health-tech and fintech. For a firm, one pack per client file, with the same structure every month, is what turns monthly reporting into a repeatable service.
 
 ## Why Xero groups end up in Excel
 
