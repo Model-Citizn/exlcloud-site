@@ -12,7 +12,7 @@ skills: [19, 12, 6, 7, 15, 3, 10]
 
 Month-end for a group on Xero usually looks the same. Export the P&L from entity one. Then entity two. Paste them into a master workbook, rename the accounts that don't match, convert the overseas entity at whatever rate is handy, and rebuild the variance table because last month's formulas pointed at the wrong rows.
 
-I've run this process for fractional CFO clients with several Xero organisations each, and a board that wants the same pack every month. The Performance Pack is the workbook I built so that process stops being a copy-and-paste exercise. It now sits at the centre of how we deliver monthly reporting.
+I've run this process as a fractional CFO for groups in health-tech and fintech lending, each with several Xero organisations and a board that wants the same pack every month. Most recently, a construction business runs its monthly project and group reporting on it. The Performance Pack is the workbook I built so that process stops being a copy-and-paste exercise. It now sits at the centre of how we deliver monthly reporting.
 
 ## Why Xero groups end up in Excel
 
@@ -72,7 +72,7 @@ The checks protect each stage of the report:
 - **Engine:** no formula errors, YTD revenue and expenses equal the sum of their months, and EBITDA equals revenue less expenses.
 - **Reports:** dashboard revenue and expenses tie to the engine, the actual v budget figures tie, and the combo dashboard agrees with the revenue table.
 
-The Gen 3 version adds a Mechanic Sheet that explains, engine by engine, how each number is built and which check protects it. When a director asks "where does that number come from?", you can trace it from the dashboard back to the Xero line in a few clicks. More on that in [EXL Cloud Gen 3: what's changed](/articles/exl-cloud-gen-3-whats-changed).
+Gen 3, due in Q1 2027, adds a Mechanic Sheet that explains, engine by engine, how each number is built and which check protects it. When a director asks "where does that number come from?", you will be able to trace it from the dashboard back to the Xero line in a few clicks. More on that in [how the workbooks have evolved from Gen 1 to Gen 3](/articles/exl-cloud-gen-3-whats-changed).
 
 ## A fractional CFO's month-end in five steps
 
@@ -90,7 +90,7 @@ Writing commentary and board papers used to take one to two days a month. With t
 
 ## When to move to a 3-way model
 
-Move when the question changes from "how did we perform?" to "what happens to cash?". The Performance Pack is a P&L performance and FP&A tool. Once the board wants a forecast balance sheet, a cash runway or funding scenarios, you need the [3-Way Driver-Based Financial Model](/articles/three-way-driver-based-financial-model-xero-gen-3), which pulls the same Xero actuals and forecasts the P&L, balance sheet and cash flow together.
+Move when the question changes from "how did we perform?" to "what happens to cash?". The Performance Pack is a P&L performance and FP&A tool. Once the board wants a forecast balance sheet, a cash runway or funding scenarios, you need the [3-Way Driver-Based Financial Model](/articles/three-way-driver-based-financial-model-xero), which pulls the same Xero actuals and forecasts the P&L, balance sheet and cash flow together.
 
 Many groups run both: the Performance Pack for the monthly pack, and the 3-way model for the quarterly reforecast and the funding conversation.
 

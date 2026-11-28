@@ -2,13 +2,13 @@
 title: "Inside the 3-Way Driver-Based Financial Model: From Xero Actuals to a 60-Month Forecast"
 author: "Lance Rubin"
 date: 2026-12-08
-excerpt: "The EXL Cloud 3-Way Driver-Based Financial Model pulls 12 months of Xero P&L and balance sheet actuals, maps them to a standard chart of accounts, and forecasts 60 months of integrated P&L, balance sheet and cash flow from drivers, with Base, Best and Worst scenarios, Monte Carlo output, investor dashboards and Power BI exports."
+excerpt: "The EXL Cloud 3-Way Driver-Based Financial Model pulls 12 months of Xero P&L and balance sheet actuals, maps them to a standard chart of accounts, and forecasts 60 months of integrated P&L, balance sheet and cash flow from drivers, with Base, Best and Worst scenarios, Monte Carlo output and Power BI exports."
 tags: ["Financial Modelling", "3-Way Model", "Xero", "Forecasting", "EXL Cloud"]
 heroType: "flow"
 kind: "product"
 skills: [4, 9, 12, 14, 2, 20, 21]
 ---
-**The short answer:** The EXL Cloud 3-Way Driver-Based Financial Model pulls 12 months of Xero P&L and balance sheet actuals, maps them to a standard chart of accounts, and forecasts 60 months of integrated P&L, balance sheet and cash flow from drivers, with Base, Best and Worst scenarios, Monte Carlo output, investor dashboards and Power BI exports.
+**The short answer:** The EXL Cloud 3-Way Driver-Based Financial Model pulls 12 months of Xero P&L and balance sheet actuals, maps them to a standard chart of accounts, and forecasts 60 months of integrated P&L, balance sheet and cash flow from drivers, with Base, Best and Worst scenarios, Monte Carlo output and Power BI exports.
 
 Most forecasts I review fail in the same place. Not the revenue logic, which is usually fine. The balance sheet. Someone built a careful P&L forecast, then plugged cash to make the balance sheet balance, and the plug quietly hid a working capital problem that turned up six months later as an overdraft.
 
@@ -25,8 +25,8 @@ The model covers the full chain: Xero data pull, account mapping, driver schedul
 | Forecast logic | PL_Logic, BS_Logic, Scenario Manager | Choose a forecast method per account and set Base, Best and Worst assumptions |
 | Driver schedules | Revenue, COGS, Other Revenue and Expense, Roles, Staff, Salaries and Wages, Working Capital, Assets, Capital, Tax, Other Balance Sheet, Other Items | Build each forecast line from its drivers |
 | Outputs | Output, Annual and Focused statements, Executive Summary, Management Report, Sources and Uses | Monthly and annual 3-way statements |
-| Analysis | Scenario, Combo, Monte Carlo and Investor dashboards, Power BI exports | Compare scenarios, see the range of outcomes, brief investors and publish to Power BI |
-| Control | Validation Checks, Mechanic Explainer | Prove it ties and explain how every number is built |
+| Analysis | Scenario, Combo and Monte Carlo dashboards (Investor dashboard from Gen 3), Power BI exports | Compare scenarios, see the range of outcomes, brief investors and publish to Power BI |
+| Control | Validation Checks (plus a Mechanic Explainer from Gen 3) | Prove it ties and explain how every number is built |
 
 ## From Xero actuals to a mapped history
 
@@ -60,13 +60,13 @@ Every input is a blue cell, every calculation is a black formula, and no busines
 
 The Scenario Manager holds Base, Best and Worst assumptions, and the dashboards show what each one does to profit, the balance sheet and cash. Growth-rate forecasts read their rates from the Scenario Manager, so switching scenario changes every dependent line at once.
 
-The Monte Carlo output shows the spread of likely results rather than one number, which is a better answer to "how confident are you?" than a single forecast line. The investor dashboard, new in Gen 3, brings funding and valuation together for capital-raising conversations, and the Sources and Uses summary shows where funding comes from and where it goes.
+The Monte Carlo output shows the spread of likely results rather than one number, which is a better answer to "how confident are you?" than a single forecast line. Gen 3, due in Q1 2027, adds an investor dashboard that brings funding and valuation together for capital-raising conversations, and the Sources and Uses summary shows where funding comes from and where it goes.
 
 Before you rely on any scenario, [Skill 20](/skills/assumption-output-reasonableness-check) tests whether the assumptions and outputs are sensible, for example whether Worst really is worse than Base, and flags anything outside a reasonable range.
 
-## 41 checks that prove it ties
+## Checks that prove it ties
 
-The validation sheet runs 41 checks, and the Mechanic Explainer shows how the model was built. Each check can be enabled or disabled, and only enabled checks count toward the error total shown in red on every sheet.
+The validation sheet proves the model ties. Each check can be enabled or disabled, and only enabled checks count toward the error total shown in red on every sheet. Gen 3 extends the sheet to 41 checks and adds a Mechanic Explainer that shows how the model was built. The Gen 3 checks cover:
 
 | What is checked | Examples |
 |---|---|
@@ -102,7 +102,7 @@ The model holds 12 months of historical actuals from Xero and 60 monthly forecas
 
 ### Can the 3-way model run scenarios and Monte Carlo simulation?
 
-Yes. The Scenario Manager holds Base, Best and Worst assumptions for the key drivers, and a scenario dashboard compares the three side by side. The model also includes a Monte Carlo output sheet, which shows the range of likely results rather than a single forecast, and an investor dashboard covering funding and valuation for capital-raising conversations.
+Yes. The Scenario Manager holds Base, Best and Worst assumptions for the key drivers, and a scenario dashboard compares the three side by side. The model also includes a Monte Carlo output sheet, which shows the range of likely results rather than a single forecast, and Gen 3 adds an investor dashboard covering funding and valuation for capital-raising conversations.
 
 ---
 

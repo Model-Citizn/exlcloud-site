@@ -1,119 +1,109 @@
 ---
-title: "EXL Cloud Gen 3: What's Changed From Gen 1 to Gen 3, and Why It Matters"
+title: "EXL Cloud Gen 1 to Gen 3: How the Workbooks Have Evolved, and What Gen 3 Adds"
 author: "Lance Rubin"
 date: 2026-12-01
-excerpt: "Gen 3 is the latest generation of the EXL Cloud workbook library for Xero. Every workbook now explains itself: a Mechanic Sheet that traces each number, a glossary, validation checks you can switch on and off, a build record of every formula, and the AI skills that suit that workbook listed on its Instructions sheet."
-tags: ["EXL Cloud", "Gen 3", "Financial Modelling", "Reporting", "AI"]
+excerpt: "Gen 1 workbooks were built and checked entirely by people. Gen 2 added AI-written content around that human logic to explain each workbook's purpose, structure and checks, with no AI-built logic. Gen 3, due in Q1 2027, adds AI-built automations, dashboards and logic, plus a Mechanic Sheet and a Human vs AI register that show exactly what was built by whom."
+tags: ["EXL Cloud", "Gen 3", "Financial Modelling", "AI", "Transparency"]
 heroType: "trending"
 kind: "product"
 skills: [1, 2, 10, 14, 21]
 ---
-**The short answer:** Gen 3 is the latest generation of the EXL Cloud workbook library for Xero. Every workbook now explains itself: a Mechanic Sheet that traces each number, a glossary, validation checks you can switch on and off, a build record of every formula, and the AI skills that suit that workbook listed on its Instructions sheet.
 
-The first generation of EXL Cloud workbooks did one job each. Pull the P&L. Build a performance report. Run a 12-month cash flow scenario. They worked, but each one had its own layout, and the person who built it was often the only person who could explain it.
+**The short answer:** Gen 1 workbooks were built and checked entirely by people. Gen 2 added AI-written content around that human logic to explain each workbook's purpose, structure and checks, with no AI-built logic. Gen 3, due in Q1 2027, adds AI-built automations, dashboards and logic, plus a Mechanic Sheet and a Human vs AI register that show exactly what was built by whom. Every generation is tested before release, with free ongoing support for any bug or error fix.
 
-Gen 2 fixed the consistency problem. Gen 3 fixes the explanation problem. That matters more now that AI helps build and extend models, because a model you can't explain is a model you can't sign off.
+People ask me two questions about AI and our workbooks. Did AI build this? And if it did, how would I know?
 
-## The explainable generation
+The honest answer depends on the generation, so here it is, generation by generation. Gen 3 answers the second question inside every workbook.
 
-Gen 3 is the explainable generation of the EXL Cloud library. It keeps everything Gen 2 introduced, including the standard layout, the zero-hardcoding rules and the validation sheet, and adds a layer that tells the user how the workbook works, what every term means, and whether the numbers can be trusted today.
+## Three generations at a glance
 
-The library itself is organised around three jobs finance teams do every month: reporting and FP&A, modelling, and financial control.
+Each generation kept the logic before it and added a layer on top.
 
-## Gen 1 to Gen 3 at a glance
-
-Each generation added a layer: Gen 1 the outputs, Gen 2 the standards, Gen 3 the explanation.
-
-| Feature | Gen 1 | Gen 2 | Gen 3 |
+| | Gen 1 | Gen 2 | Gen 3 (Q1 2027) |
 |---|---|---|---|
-| Layout and navigation | Set by each workbook | One standard layout across the library | Same standard layout |
-| Instructions sheet | Basic notes | Sheet directory, cell legend, refresh steps | Adds relevant AI skills and complex formula notes |
-| Validation | Varied by workbook | PASS/FAIL checks rolled up to one status | Per-check Enabled toggle, warning states, checks that stop a bad pull |
-| Explaining the numbers | Ask the builder | Plain-English formula notes | Mechanic Sheet: logic flow, glossary, engine walkthrough |
-| Build record | None | None | Formula Map of every formula cell |
-| AI skills | None | Separate skills library | Skills matched to each workbook on its Instructions sheet |
+| Who built the logic | Trained professional modellers and actuaries; 100% human | The same human-built logic and structure | Human-built logic plus AI-built additions |
+| What AI contributed | Nothing: pre-AI | Content around the logic to explain purpose, structure and validations | Automations, dashboards, logic bolt-ons and scenario dashboards |
+| AI-built formulas or outputs | None | None, other than content that aids visibility | Yes, each one recorded in the Human vs AI register |
+| How you can tell | Built and checked by people | Instructions, formula notes and check descriptions | Mechanic Sheet, Formula Map and Human vs AI register in every workbook |
+| Tested before release | Yes | Yes | Yes |
 
-The Gen 2 standards are covered in [Zero Hardcoding: The EXL Cloud Standard for Driver-Based 3-Way Models](/articles/zero-hardcoding-driver-based-3-way-model-standards). The rest of this article covers what Gen 3 adds.
+## Gen 1: built and checked by people
 
-## The Mechanic Sheet: every workbook explains itself
+Every Gen 1 workbook was constructed by trained professional modellers and actuaries, and checked by them before release. No AI was involved in the build. The reports, models and data pulls in the library today all start from that human-built core: the Performance Pack, Positions & Returns, the scenario models, the Insights dashboards and the Xero data pulls.
 
-A Mechanic Sheet is the workbook's own manual, written for the person who has to explain a number. It sits second in every Gen 3 workbook, straight after the Instructions sheet, and is read-only.
+## Gen 2: AI for transparency, not logic
 
-Each Mechanic Sheet follows the same structure:
+Gen 2 used AI to write the content that sits around the logic, so anyone opening a workbook can understand what it is for, how it is laid out and what its checks prove. The logic itself did not change. AI did not build formulas, calculations or outputs in Gen 2.
 
-1. **Logic flow.** A top-to-bottom diagram of how a number travels: settings and raw data, the calculation engine, engine outputs, reports and dashboards, then validation. Each box only uses the box above it.
-2. **Glossary.** Every acronym and abbreviation used in the workbook, with where it appears.
-3. **Engine walkthrough.** Each calculation engine in plain English, with the exact cell references that build each number and a health check for that stage.
-4. **Cross-cutting mechanics.** Sign conventions, refresh order, the alert line and how to trace any number back to the Xero line it came from.
-5. **Validation coverage.** A table of every check and the stage of the workbook it protects.
+What Gen 2 added to each workbook:
+
+- **An Instructions sheet** with a sheet directory, a cell legend and step-by-step refresh instructions.
+- **Complex formula notes** that explain the hardest formulas in plain English, with their exact location.
+- **Plain-English validation checks** that say what each check protects, all rolled up to one status on every sheet.
+- **Relevant skills** listed on the Instructions sheet, with a download link for each.
+
+## Gen 3: AI-built, and it tells you so
+
+Gen 3 is the first generation where AI builds content inside the workbook: automations, dashboards, logic bolt-ons and scenario dashboards. Examples in development include an Investor Dashboard for funding and valuation in the 3-Way model, and additional integrity checks such as the retained earnings roll-forward.
+
+Because AI now builds some of the content, Gen 3 shows you exactly where. Every Gen 3 workbook includes three things for transparency:
+
+1. **A Mechanic Sheet.** The workbook's own manual: a logic-flow diagram from settings to raw data, calculations, reports and checks; a glossary of every acronym; an engine-by-engine walkthrough with the cell references that build each number; and a table showing which validation check protects each stage.
+2. **A Human vs AI register.** Every sheet, formula, chart and table, marked as built by a person or built with AI, with a summary of the AI share on the Mechanic Sheet.
+3. **A Formula Map.** Every formula cell in the workbook, by sheet and cell, with who built it.
+
+These go to customers on purpose. If you are signing off a forecast or a board pack, you should be able to see which parts were built by a person and which with AI. Gen 3 puts that on a sheet, not in a promise.
+
+## The Mechanic Sheet: tracing any number
 
 The test I use is simple. If a director points at a number in a board pack, can the analyst explain it in under a minute without opening the formula bar? With a Mechanic Sheet, they read the answer off the page.
 
-## Validation checks you can switch on and off
+The Mechanic Sheet works top to bottom: each box in the logic flow only uses the box above it. If a dashboard number looks wrong, you work back up, from the dashboard to the calculation engine to the data sheet to the Master Control settings, with the exact cell at every step.
 
-Every check returns a flag, the flags roll up to one error count, and the error message appears in red at the top of every sheet. A blank alert line means every enabled check has passed.
+## Tested before release, supported after
 
-Gen 3 adds three refinements:
+Every workbook in every generation is tested and checked before release. If you find a bug or an error after release, fixes are covered by free ongoing support. That applies equally to logic built by a person and logic built with AI.
 
-- **Enabled toggle.** Each check can be switched on or off in the Enabled column, so a check that doesn't apply to your data does not keep the whole workbook in an error state.
-- **Warnings that don't block.** Data-quality flags are reported as warnings and are not counted as errors, so a missing optional table does not hide a real problem.
-- **Checks that stop a bad pull.** In workbooks such as the Financial Control Master Toolkit and the R&D claim template, the critical settings checks must pass before the Xero pull runs, so you can't overwrite good data with a pull from the wrong period.
+## The workbook library
 
-[Skill 10](/skills/anomaly-detection) adds new PASS/FAIL checks to any workbook in the same pattern.
+The library covers three areas of finance work, with AI enablement running across all of them.
 
-## The Gen 3 library
-
-The library is grouped by the three jobs finance teams do every month, each with its own workbooks.
-
-| Pillar | Workbooks |
+| Area | Workbooks |
 |---|---|
 | Reporting and FP&A | Performance Pack (Performance Reports for Xero), Positions & Returns, Profit & Loss Insights, Trial Balance Insights, Accounts Receivable Insights, Accounts Payable Insights, Consolidation Template |
-| Modelling | 3-Way Driver-Based Financial Model (with a tracking-category version), One-Way Cash Flow Scenario Model, One-Way Profit Performance Scenario Model, Weekly Cash Flow Model, Human Capital Model, Accounts Receivable Model, Weel Expense Model, Advanced Rolling Property Development Model |
+| Modelling | 3-Way Driver-Based Financial Model, One-Way Cash Flow Scenario Model, One-Way Profit Performance Scenario Model, Weekly Cash Flow Model, Human Capital Model, Accounts Receivable Model, Weel Expense Model, Advanced Rolling Property Development Model |
 | Financial control automation | Financial Control Master Toolkit, data push workbooks (manual journals, bank transactions, invoices and bills, quotes, chart of accounts), Bookkeeping Quoting Tool, Australian R&D claim template |
 
 Underneath sit the data pull workbooks: profit and loss, balance sheet and budgets, trial balance, account transactions, invoices and bills, contacts, chart of accounts and FX rates.
 
-Each area has its own guide: [multi-entity reporting and FP&A](/articles/multi-entity-reporting-fpa-xero-performance-pack), [the 3-way driver-based model](/articles/three-way-driver-based-financial-model-xero-gen-3) and [financial control automation](/articles/financial-control-automation-xero-excel). Running across all three is [AI enablement](/articles/ai-enablement-finance-claude-skills-deterministic-excel): the Claude skills plus the deterministic Excel (Power Query, LAMBDA, VBA) behind them.
+Each area has its own guide: [multi-entity reporting and FP&A](/articles/multi-entity-reporting-fpa-xero-performance-pack), [the 3-way driver-based model](/articles/three-way-driver-based-financial-model-xero) and [financial control automation](/articles/financial-control-automation-xero-excel). Running across all three is [AI enablement](/articles/ai-enablement-finance-claude-skills-deterministic-excel): the Claude skills, plus the deterministic Excel (Power Query, LAMBDA, VBA) behind them.
 
-## The right skills, listed in every workbook
+## Why the register matters more with AI
 
-Every Gen 3 Instructions sheet lists the AI skills that suit that workbook, with a download link. You don't have to work out which of the 20+ skills applies.
+AI can extend a model in minutes. The reviewer still has to understand the result, and the board still holds the finance team accountable for it. Speed without transparency moves the risk; it doesn't remove it.
 
-| Workbook | Skills listed on its Instructions sheet |
-|---|---|
-| 3-Way Driver-Based Financial Model | 04 Trial Balance Mapper, 09 Assumption Register Builder, 12 Variance Analysis Reporter, 14 Change Log & Audit Trail |
-| Performance Pack | 03 Clean & Validate Data, 05 Period Table Builder, 10 Anomaly Detection |
-| Human Capital Model | 17 Human Capital Report Commentary, 10 Anomaly Detection, 14 Change Log & Audit Trail |
-| Financial Control Master Toolkit | 03 Clean & Validate Data, 10 Anomaly Detection |
-
-The skills run through the Claude add-in for Excel. They follow the same standards as the workbooks, which is what makes their output checkable. [Skill 21](/skills/model-best-practice-benchmark) benchmarks a whole model against those standards, and [Skill 14](/skills/change-log-audit-trail) adds the change log and Claude log that record what changed and who, or what, changed it.
-
-## Why explainability matters more with AI
-
-Speed without explanation moves the risk; it doesn't remove it. AI can extend a model in minutes. The reviewer still has to understand the result, and the board still holds the finance team accountable for it.
-
-Gen 3 gives the reviewer three things to work from: the Mechanic Sheet to understand the logic, the Validation Checks to prove it ties, and the Formula Map to see exactly what is in the workbook. That is the same discipline an auditor applies to a ledger, applied to a model.
+Gen 3 gives the reviewer three things to work from: the Mechanic Sheet to understand the logic, the Validation Checks to prove it ties, and the Human vs AI register to see exactly what AI contributed. [Skill 14](/skills/change-log-audit-trail) keeps the same record for any change you make afterwards, and [Skill 21](/skills/model-best-practice-benchmark) benchmarks the whole model against the standard.
 
 ## Frequently asked questions
 
-### What is EXL Cloud Gen 3?
+### When will EXL Cloud Gen 3 be released?
 
-EXL Cloud Gen 3 is the third generation of the EXL Cloud workbook library for Xero and Excel. It keeps the Gen 2 structure and standards, and adds explainability to every workbook: a Mechanic Sheet that shows how each number is built, a glossary, switchable validation checks that can stop a bad data pull, a formula-level build record, and the relevant AI skills listed on each Instructions sheet.
+Gen 3 is in development and expected in Q1 2027. Gen 2 workbooks remain the current release until then. Gen 3 workbooks will roll out across the library, each tested and checked before release.
 
-### What is the difference between EXL Cloud Gen 2 and Gen 3?
+### Was AI used to build EXL Cloud workbooks?
 
-Gen 2 standardised the library: consistent Instructions sheets, navigation, formatting, formula notes and validation checks rolled up to one status. Gen 3 builds on that by making each workbook explain itself. It adds the Mechanic Sheet, an acronym glossary, per-check Enabled toggles with PASS, FAIL and warning states, checks that stop a data pull when settings are wrong, and a Formula Map of every formula.
+Not in Gen 1, which was built and checked entirely by trained modellers and actuaries. In Gen 2, AI wrote the explanatory content around the human-built logic, such as instructions, formula notes and check descriptions, but built no formulas or outputs. In Gen 3, AI builds automations, dashboards and logic additions, and the Human vs AI register shows exactly which ones.
 
-### What is a Mechanic Sheet in an EXL Cloud workbook?
+### What is the Human vs AI register?
 
-A Mechanic Sheet is a read-only sheet that explains how the workbook works in plain English. It shows the logic flow from settings to raw data, calculation engines, reports and validation, defines every acronym used, walks through each engine with the cell references that build each number, and lists which validation check protects each stage. It is the first place to look when a number needs explaining.
+It is a sheet in every Gen 3 workbook that lists each sheet, formula, chart and table and records whether a person built it or it was built with AI. The Formula Map lists every formula cell the same way. Both ship to customers so you can see what AI contributed before you rely on the numbers.
 
-### Which workbooks are in the EXL Cloud library?
+### What support is included if I find an error?
 
-The library covers three areas. Reporting and FP&A includes the Performance Pack, Positions & Returns, Insights dashboards and the Consolidation Template. Modelling includes the 3-Way Driver-Based Financial Model, cash flow and profit scenario models, the Weekly Cash Flow Model and the Human Capital Model. Financial control automation includes the Financial Control Master Toolkit, data push workbooks and bookkeeping tools.
+Every workbook is tested and checked before release. If you find a bug or an error afterwards, the fix is covered by free ongoing support, whichever generation the workbook belongs to and whether the logic was built by a person or with AI.
 
 **Go deeper:** <a href="https://www.modelcitizn.com/knowledge-hub/blogs/error-checks-excel/" target="_blank" rel="noopener">Error Checks for Excel</a> and <a href="https://www.modelcitizn.com/knowledge-hub/blogs/3-way-financial-modelling/" target="_blank" rel="noopener">3-Way Financial Model: Fundamentals</a> on the Model Citizn Knowledge Hub.
 
 ---
 
-<p><em>Gen 3 workbooks are rolling out across the EXL Cloud library. See the <a href="/features">workbook library</a>, browse the <a href="/skills">AI skills</a>, or start a free trial from the <a href="/pricing">pricing page</a>.</em></p>
+<p><em>Gen 2 workbooks are available now and connect to Xero in 8 clicks; Gen 3 is due in Q1 2027. See the <a href="/features">workbook library</a>, browse the <a href="/skills">AI skills</a>, or start a free trial from the <a href="/pricing">pricing page</a>.</em></p>

@@ -50,7 +50,7 @@ Step 5 is the control. Six months later, when an auditor asks what supported an 
 
 ## Checks that stop bad data at the door
 
-Sixteen checks run across settings, data and journals, and the critical ones stop the Xero pull until they pass.
+Sixteen checks run across settings, data and journals. In the Gen 3 toolkit, the critical ones stop the Xero pull until they pass.
 
 - **Settings:** periods between 1 and 24, and the end month must already have closed.
 - **Data:** each pulled table is tested for content after the pull. Missing optional data sets are flagged as warnings rather than errors.
@@ -76,7 +76,7 @@ The Bookkeeping Quoting Tool deserves a mention for practices. Quoting from tran
 
 ## Control comes first
 
-Reporting and forecasting are only as reliable as the ledger they start from. A close that is pulled, checked and posted from one workbook gives the [Performance Pack](/articles/multi-entity-reporting-fpa-xero-performance-pack) and the [3-way model](/articles/three-way-driver-based-financial-model-xero-gen-3) clean actuals to work from, and that is where the time saved at month-end is really won.
+Reporting and forecasting are only as reliable as the ledger they start from. A close that is pulled, checked and posted from one workbook gives the [Performance Pack](/articles/multi-entity-reporting-fpa-xero-performance-pack) and the [3-way model](/articles/three-way-driver-based-financial-model-xero) clean actuals to work from, and that is where the time saved at month-end is really won.
 
 ## Frequently asked questions
 
@@ -94,7 +94,7 @@ Pull invoices from Xero with their amounts due, due dates, status and days overd
 
 ### What validation checks should run before posting journals to Xero?
 
-At a minimum, every journal line should have a narration, an account, a line type and an amount, and total debits should equal total credits for each journal. Settings checks should also confirm the period is valid and has already closed. In the Financial Control Master Toolkit, failures in the critical settings checks stop the data pull until they are fixed.
+At a minimum, every journal line should have a narration, an account, a line type and an amount, and total debits should equal total credits for each journal. Settings checks should also confirm the period is valid and has already closed. In the Gen 3 Financial Control Master Toolkit, failures in the critical settings checks stop the data pull until they are fixed.
 
 ---
 

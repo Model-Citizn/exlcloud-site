@@ -14,7 +14,9 @@ I've watched finance teams ask an AI tool for the same number every month. The r
 
 That isn't AI enablement. It's using a probabilistic tool for a deterministic job. The better pattern is to use AI to **build** the tool once, test it, lock it in Excel, and let the tool run every month. AI then goes back to the work it is good at: drafting, explaining and spotting what looks wrong.
 
-The same pattern runs through [multi-entity reporting and FP&A](/articles/multi-entity-reporting-fpa-xero-performance-pack), [modelling](/articles/three-way-driver-based-financial-model-xero-gen-3) and [financial control automation](/articles/financial-control-automation-xero-excel).
+I've seen that split work in a recent AI enablement engagement with a construction business. The Performance Pack and the Financial Control Master Toolkit run the monthly numbers, and Claude drafts the project commentary for the team to review and sign off.
+
+The same pattern runs through [multi-entity reporting and FP&A](/articles/multi-entity-reporting-fpa-xero-performance-pack), [modelling](/articles/three-way-driver-based-financial-model-xero) and [financial control automation](/articles/financial-control-automation-xero-excel).
 
 ## AI enablement follows HACK
 
@@ -46,9 +48,9 @@ The rule of thumb is to ask Claude for the **tool**, not the **answer**. "Write 
 
 ## Power Query, LAMBDA, VBA and structured references
 
-Each one handles a different layer: Power Query brings data in, LAMBDA and structured references calculate it, and VBA moves it between Excel and Xero. The EXL Cloud Gen 3 workbooks show the pattern.
+Each one handles a different layer: Power Query brings data in, LAMBDA and structured references calculate it, and VBA moves it between Excel and Xero. The EXL Cloud workbooks show the pattern.
 
-**Structured references.** Every Gen 3 workbook lands Xero data in named Excel tables (tPL for the P&L, tBS for the balance sheet, tInvoices for invoices) and reads them by column name. The Performance Pack's actuals engine is one formula pattern like this, copied across every month and account type:
+**Structured references.** EXL Cloud workbooks land Xero data in named Excel tables (tPL for the P&L, tBS for the balance sheet, tInvoices for invoices) and reads them by column name. The Performance Pack's actuals engine is one formula pattern like this, copied across every month and account type:
 
 ```text
 =SUMIFS(tPL[Group Values], tPL[Organisation Name], $B18, tPL[Type], $C18,
@@ -57,7 +59,7 @@ Each one handles a different layer: Power Query brings data in, LAMBDA and struc
 
 When next month's pull adds rows, the table grows and the formula still reads the whole column. Nothing to extend, nothing to break.
 
-**LAMBDA and LET.** The Human Capital Model uses LET to make a salary rule readable, and LAMBDA to total each month of a spilled staff forecast:
+**LAMBDA and LET.** The Gen 3 Human Capital Model uses LET to make a salary rule readable, and LAMBDA to total each month of a spilled staff forecast:
 
 ```text
 =LET(s, [@[Base Annual Salary]] + [@[Salary Adjustment]] + $C$11, s * (s > 0))
@@ -69,7 +71,7 @@ The first names the adjusted salary once, then floors it at zero. The second sum
 
 **VBA.** The Xero connection runs through macro buttons: Get Organisations, Pull Data, and, in the Financial Control Master Toolkit, Push Journals. In the 3-Way model, macros also refresh the chart of accounts and apply the account mapping. Every formula still works without them. The macros move data; the formulas calculate it.
 
-**Power Query.** The Gen 3 workbooks pull from Xero directly, so they don't need it. Power Query earns its place for everything else: bank exports, payroll CSVs, CRM pipelines and the other systems your Xero file doesn't hold. The 3-Way model accepts data from another source as long as it lands in the same table structure, and Power Query is the repeatable way to get it into that shape. A simple bank-export query looks like this:
+**Power Query.** EXL Cloud workbooks pull from Xero directly, so they don't need it. Power Query earns its place for everything else: bank exports, payroll CSVs, CRM pipelines and the other systems your Xero file doesn't hold. The 3-Way model accepts data from another source as long as it lands in the same table structure, and Power Query is the repeatable way to get it into that shape. A simple bank-export query looks like this:
 
 ```powerquery
 let
@@ -152,4 +154,4 @@ Yes. Claude can draft Power Query M code, LAMBDA and LET formulas, and VBA modul
 
 ---
 
-<p><em>EXL Cloud's 20+ AI skills and Gen 3 workbooks are built on this split: Claude for the drafting and the building, deterministic Excel for the running. Browse the <a href="/skills">skills library</a> or the <a href="/features">workbook library</a>, or start a free trial from the <a href="/pricing">pricing page</a>. For whole-team AI enablement, the AI-Powered Accountant program on <a href="https://maven.com/modelcitizn" target="_blank" rel="noopener">Maven</a> teaches the HACK sequence end to end.</em></p>
+<p><em>EXL Cloud's 20+ AI skills and the Gen 3 workbooks due in Q1 2027 are built on this split: Claude for the drafting and the building, deterministic Excel for the running. Browse the <a href="/skills">skills library</a> or the <a href="/features">workbook library</a>, or start a free trial from the <a href="/pricing">pricing page</a>. For whole-team AI enablement, the AI-Powered Accountant program on <a href="https://maven.com/modelcitizn" target="_blank" rel="noopener">Maven</a> teaches the HACK sequence end to end.</em></p>
