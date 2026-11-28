@@ -14,7 +14,7 @@ Month-end for a group on Xero usually looks the same. Export the P&L from entity
 
 I've run this process as a fractional CFO for groups in health-tech and fintech lending, each with several Xero organisations and a board that wants the same pack every month. Most recently, a construction business runs its monthly project and group reporting on it. The Performance Pack is the workbook I built so that process stops being a copy-and-paste exercise. It now sits at the centre of how we deliver monthly reporting.
 
-EXL Cloud is used by accounting and advisory firms and in-house finance teams across Australia, New Zealand, the UK and South Africa, in businesses ranging from a dental practice to construction, health-tech and fintech. For a firm, one pack per client file, with the same structure every month, is what turns monthly reporting into a repeatable service.
+EXL Cloud is used by accounting and advisory firms and in-house finance teams in Australia, the UK and New Zealand, and further afield in the US and South Africa, in businesses ranging from a dental practice to construction, health-tech and fintech. For a firm, one pack per client file, with the same structure every month, is what turns monthly reporting into a repeatable service.
 
 ## Why Xero groups end up in Excel
 
@@ -24,13 +24,13 @@ The gap is rarely the accounting. It is the monthly mechanics: getting consisten
 
 ## How the Performance Pack combines entities
 
-You choose the settings once in Master Control and the pull does the rest. Every selected entity lands in the same two tables, one for actuals and one for budgets, with each line carrying its organisation, account type, tracking categories, period, and its value in both the entity's own currency and the target currency.
+You choose the settings once in Master Control and the pull does the rest. Every selected entity lands in the same two tables, one for actuals and one for budgets, with each line carrying its organisation, account type, tracking categories, period, and its value in both the entity's own currency and the target currency. Exchange rates come from a live currency feed, so the target can be any currency.
 
 | Setting in Master Control | What it controls |
 |---|---|
 | Organisations (mark with x) | Which Xero entities are pulled into the pack |
 | End date and periods (up to 24) | The last reporting month and how far back the pull goes |
-| Target currency | The single currency used for group figures (AUD, NZD, GBP, ZAR or any other) |
+| Target currency | The single currency used for group figures; any currency, converted at rates from the live currency feed |
 | Accounting basis | Accrual or cash |
 | Tracking categories | None, category 1, category 2 or both |
 | Budget type | Which Xero budget is used for actual v budget |

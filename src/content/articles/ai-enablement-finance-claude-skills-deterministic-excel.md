@@ -69,7 +69,7 @@ When next month's pull adds rows, the table grows and the formula still reads th
 =BYCOL(H19#, LAMBDA(x, SUM(x)))
 ```
 
-The first names the adjusted salary once, then floors it at zero. The second sums every column of the staff array in one formula, however many people or months the forecast holds. The same model picks the statutory superannuation rate for each period from a rate table, so a change in the legislated rate is one row in a table, not a hunt through formulas. The same pattern works for any rate that changes by period, from KiwiSaver to UK pension auto-enrolment to a South African retirement fund.
+The first names the adjusted salary once, then floors it at zero. The second sums every column of the staff array in one formula, however many people or months the forecast holds. The same model picks the statutory superannuation rate for each period from a rate table, so a change in the legislated rate is one row in a table, not a hunt through formulas. The same pattern works for any rate that changes by period, from UK pension auto-enrolment and KiwiSaver to US 401(k) and South African retirement-fund contributions.
 
 **VBA.** The Xero connection runs through macro buttons: Get Organisations, Pull Data, and, in the Financial Control Master Toolkit, Push Journals. In the 3-Way model, macros also refresh the chart of accounts and apply the account mapping. Every formula still works without them. The macros move data; the formulas calculate it.
 
