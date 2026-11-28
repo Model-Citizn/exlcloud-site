@@ -1,7 +1,7 @@
 ---
 title: "AI Enablement for Finance Teams: Claude Skills Plus Deterministic Excel (Power Query, LAMBDA, VBA)"
 author: "Lance Rubin"
-date: 2026-12-08
+date: 2026-12-10
 excerpt: "AI enablement in finance is not asking AI for the answer every month. It is using AI to build deterministic tools once (Power Query imports, LAMBDA functions, VBA automation, Excel tables with structured references and validation checks) and keeping AI for the drafting and judgement work, with a person reviewing both."
 tags: ["AI Enablement", "Claude", "Power Query", "LAMBDA", "VBA"]
 heroType: "grid"

@@ -1,7 +1,7 @@
 ---
 title: "Multi-Entity Reporting and FP&A in Xero: How the EXL Cloud Performance Pack Works"
 author: "Lance Rubin"
-date: 2026-12-01
+date: 2026-12-03
 excerpt: "Xero reports one organisation at a time. The EXL Cloud Performance Pack pulls actuals and budgets from every Xero entity you select, converts them to one reporting currency, and produces actual v budget, year-to-date and prior-year reporting with dashboards and 16 validation checks, so group FP&A runs from one workbook."
 tags: ["FP&A", "Reporting", "Xero", "Multi-Entity", "EXL Cloud"]
 heroType: "chart"
