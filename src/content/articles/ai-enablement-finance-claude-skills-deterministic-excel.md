@@ -16,6 +16,8 @@ That isn't AI enablement. It's using a probabilistic tool for a deterministic jo
 
 I've seen that split work in a recent AI enablement engagement with a construction business. The Performance Pack and the Financial Control Master Toolkit run the monthly numbers, and Claude drafts the project commentary for the team to review and sign off.
 
+Accounting and advisory firms face the same choice at scale. Across a client base, a tested query or macro is reused hundreds of times, so the case for building it once, properly, is even stronger.
+
 The same pattern runs through [multi-entity reporting and FP&A](/articles/multi-entity-reporting-fpa-xero-performance-pack), [modelling](/articles/three-way-driver-based-financial-model-xero) and [financial control automation](/articles/financial-control-automation-xero-excel).
 
 ## AI enablement follows HACK
@@ -67,7 +69,7 @@ When next month's pull adds rows, the table grows and the formula still reads th
 =BYCOL(H19#, LAMBDA(x, SUM(x)))
 ```
 
-The first names the adjusted salary once, then floors it at zero. The second sums every column of the staff array in one formula, however many people or months the forecast holds. The same model picks the statutory superannuation rate for each period from a rate table, so a change in the legislated rate is one row in a table, not a hunt through formulas.
+The first names the adjusted salary once, then floors it at zero. The second sums every column of the staff array in one formula, however many people or months the forecast holds. The same model picks the statutory superannuation rate for each period from a rate table, so a change in the legislated rate is one row in a table, not a hunt through formulas. The same pattern works for any rate that changes by period, from KiwiSaver to UK pension auto-enrolment to a South African retirement fund.
 
 **VBA.** The Xero connection runs through macro buttons: Get Organisations, Pull Data, and, in the Financial Control Master Toolkit, Push Journals. In the 3-Way model, macros also refresh the chart of accounts and apply the account mapping. Every formula still works without them. The macros move data; the formulas calculate it.
 

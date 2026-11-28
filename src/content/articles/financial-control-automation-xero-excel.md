@@ -23,7 +23,7 @@ The Financial Control Master Toolkit pulls five Xero data sets into one workbook
 | Profit and loss | Period review by account, organisation and tracking category |
 | Balance sheet | Period-end balances for reconciliation and review |
 | Account transactions | Journal-line detail with contact, source, net, gross and tax amounts |
-| Payroll | Employee details, salary, superannuation and PAYG rates |
+| Payroll | Employee details, salary, retirement contributions and tax withholding rates |
 | Invoices | Amounts due, paid and credited, due dates and days overdue |
 
 Each data set lands in its own Excel table with a pivot summary. Values arrive in each entity's own currency and converted to the target currency, so a multi-entity group reviews everything in one currency.
@@ -68,11 +68,11 @@ The data push workbooks, the Bookkeeping Quoting Tool and the Australian R&D cla
 | Bank Transactions Push | Loading bank transactions into Xero in bulk |
 | Invoices and Bills Push | Creating invoices and bills in Xero from a schedule |
 | Quotes Push | Creating Xero quotes in bulk |
-| Chart of Accounts Push | Creating or updating accounts in a Xero file from an Excel list |
+| Chart of Accounts Push | Creating or updating accounts in a Xero file from an Excel list, for example when a firm sets up each client file from its standard chart |
 | Bookkeeping Quoting Tool | Counting transactions by source type and pricing the work from standard hours and an hourly rate |
 | R&D claim template (Australia) | Bringing payroll, timesheets, R&D projects, supporting expenses and subscriptions together to calculate eligible R&D spend |
 
-The Bookkeeping Quoting Tool deserves a mention for practices. Quoting from transaction volumes, rather than from how busy the client seems, is the difference between a fixed fee that holds and one that quietly loses money. The R&D template supports the calculation and the evidence trail. Eligibility and the claim itself remain a matter for your tax adviser.
+The Bookkeeping Quoting Tool deserves a mention for accounting and bookkeeping firms. Quoting from transaction volumes, rather than from how busy the client seems, is the difference between a fixed fee that holds and one that quietly loses money. The R&D template supports the calculation and the evidence trail. Eligibility and the claim itself remain a matter for your tax adviser.
 
 ## Control comes first
 

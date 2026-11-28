@@ -14,6 +14,8 @@ Month-end for a group on Xero usually looks the same. Export the P&L from entity
 
 I've run this process as a fractional CFO for groups in health-tech and fintech lending, each with several Xero organisations and a board that wants the same pack every month. Most recently, a construction business runs its monthly project and group reporting on it. The Performance Pack is the workbook I built so that process stops being a copy-and-paste exercise. It now sits at the centre of how we deliver monthly reporting.
 
+EXL Cloud is used by accounting and advisory firms and in-house finance teams across Australia, New Zealand, the UK and South Africa, in businesses ranging from a dental practice to construction, health-tech and fintech. For a firm, one pack per client file, with the same structure every month, is what turns monthly reporting into a repeatable service.
+
 ## Why Xero groups end up in Excel
 
 Xero doesn't report across entities natively. It is a single-entity ledger, so each organisation reports on its own and there is no built-in group P&L across entities. That design suits most small businesses. It breaks down for groups, franchise networks, holding structures, offshore subsidiaries and fractional CFOs who look after several companies at once.
@@ -28,7 +30,7 @@ You choose the settings once in Master Control and the pull does the rest. Every
 |---|---|
 | Organisations (mark with x) | Which Xero entities are pulled into the pack |
 | End date and periods (up to 24) | The last reporting month and how far back the pull goes |
-| Target currency | The single currency used for group figures |
+| Target currency | The single currency used for group figures (AUD, NZD, GBP, ZAR or any other) |
 | Accounting basis | Accrual or cash |
 | Tracking categories | None, category 1, category 2 or both |
 | Budget type | Which Xero budget is used for actual v budget |
@@ -74,7 +76,7 @@ The checks protect each stage of the report:
 
 Gen 3, due in Q1 2027, adds a Mechanic Sheet that explains, engine by engine, how each number is built and which check protects it. When a director asks "where does that number come from?", you will be able to trace it from the dashboard back to the Xero line in a few clicks. More on that in [how the workbooks have evolved from Gen 1 to Gen 3](/articles/exl-cloud-gen-3-whats-changed).
 
-## A fractional CFO's month-end in five steps
+## Month-end for firms and fractional CFOs, in five steps
 
 Refresh, validate, analyse, then write. The order matters, because commentary written on unvalidated numbers is the most expensive mistake in reporting.
 

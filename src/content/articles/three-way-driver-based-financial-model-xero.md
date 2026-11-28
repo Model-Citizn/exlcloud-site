@@ -12,7 +12,7 @@ skills: [4, 9, 12, 14, 2, 20, 21]
 
 Most forecasts I review fail in the same place. Not the revenue logic, which is usually fine. The balance sheet. Someone built a careful P&L forecast, then plugged cash to make the balance sheet balance, and the plug quietly hid a working capital problem that turned up six months later as an overdraft.
 
-A 3-way model removes the plug. Every forecast dollar of revenue becomes a debtor, then cash. Every hire becomes wages, PAYG, superannuation and a payable. If the balance sheet doesn't balance, the model tells you, in red, on every sheet.
+A 3-way model removes the plug. Every forecast dollar of revenue becomes a debtor, then cash. Every hire becomes wages, tax withheld, superannuation or pension, and a payable. If the balance sheet doesn't balance, the model tells you, in red, on every sheet.
 
 ## What's in the model
 
@@ -47,12 +47,14 @@ Each account gets a forecast method, and the detailed schedules handle the lines
 - **Revenue:** volume times price across five channels, mapped to the model's revenue accounts.
 - **Cost of sales:** per product, either a unit cost or a margin.
 - **Other revenue and expenses:** specific amounts by account.
-- **Salaries and wages:** roles with annual salary, FTE factor, rate increases and PAYG rate; staff with start and termination dates; superannuation rate.
-- **Working capital:** revenue and expenses split across payment profiles for debtors, creditors and inventory, plus employment provisions such as PAYG, super payable and annual leave.
+- **Salaries and wages:** roles with annual salary, FTE factor, rate increases and a PAYG (PAYE) withholding rate; staff with start and termination dates; a superannuation or pension contribution rate.
+- **Working capital:** revenue and expenses split across payment profiles for debtors, creditors and inventory, plus employment provisions such as tax withheld, superannuation or pension payable, and annual leave.
 - **Assets:** capital expenditure with five fixed asset and five intangible asset depreciation profiles.
 - **Capital:** up to three debt facilities, each credit foncier or custom, with maturity dates, limits, manual drawdowns or repayments and line fees; equity raisings, buybacks and dividends; and a terminal valuation for the DCF.
-- **Tax:** GST rate, payment frequency and affected accounts; payroll tax rate and threshold by year; corporate tax rate, assessment frequency, and deferred tax assets and liabilities.
+- **Tax:** GST or VAT rate, payment frequency and affected accounts; payroll tax rate and threshold by year (zero where it doesn't apply); corporate tax rate, assessment frequency, and deferred tax assets and liabilities.
 - **Other items:** bad debt provisions, prepayments, deferred revenue recognised over a chosen number of months, and accrued expenses.
+
+The input labels use Australian terms (GST, PAYG, superannuation), but they are rates and timings, so the same inputs cover VAT, PAYE and pension contributions for businesses in New Zealand, the UK and South Africa.
 
 Every input is a blue cell, every calculation is a black formula, and no business number is typed into a calculation. Those standards are set out in [Zero Hardcoding: The EXL Cloud Standard for Driver-Based 3-Way Models](/articles/zero-hardcoding-driver-based-3-way-model-standards).
 
