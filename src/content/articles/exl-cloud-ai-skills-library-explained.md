@@ -69,7 +69,7 @@ skills: [1, 2, 10, 20, 21]
 <p>Every skill was built and tested against real EXL Cloud Gen 2 workbooks by the Model Citizn team, then refined on live client engagements. That's why they're opinionated: they encode how we actually build and review models, not a generic idea of what a model should look like.</p>
 <h2>Frequently asked questions</h2>
 <h3>Which plan includes the AI skills?</h3>
-<p>The skills library is included in the Advanced Content plan ($170 AUD/month, 5 Xero connections included). The plan also includes the 3-way driver-based model, Performance Reports, cash flow and profit scenario models, Power BI integration and HTML board packs.</p>
+<p>The skills library is included in the Advanced Content plan ($170 AUD/month, 5 Xero connections and <strong>unlimited seats</strong> included). The plan also includes the 3-way driver-based model, Performance Reports, cash flow and profit scenario models, Power BI integration and HTML board packs.</p>
 <h3>Do I need a paid Claude account?</h3>
 <p>Skills are loaded into Claude, so you need access to Claude with skills enabled. Check Anthropic's current plan details for which tiers support skills.</p>
 <h3>Can I edit or extend a skill?</h3>

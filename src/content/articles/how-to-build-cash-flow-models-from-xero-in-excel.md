@@ -57,4 +57,4 @@ kind: "guide"
 <h3>Can I build a cash flow model directly in Xero?</h3>
 <p>Xero's built-in reporting is limited to historical snapshots and simple projections. For driver-based forecasting, scenario modelling, and board-ready output, you need Excel. Xero handles the general ledger; Excel handles the modelling.</p>
 <h3>How does EXL Cloud help with cash flow modelling from Xero?</h3>
-<p>EXL Cloud connects Excel to Xero and pulls live trial balance, P&amp;L, balance sheet, journals, and transactions in a structured format. The Advanced Content plan includes pre-built 3-way financial models with scenario managers and validation checks. Pricing starts at $70 AUD/month (Data Pull) or $170 AUD/month (Advanced Content), both with 5 Xero connections.
+<p>EXL Cloud connects Excel to Xero and pulls live trial balance, P&amp;L, balance sheet, journals, and transactions in a structured format. The Advanced Content plan includes pre-built 3-way financial models with scenario managers and validation checks. Pricing starts at $70 AUD/month (Data Pull) or $170 AUD/month (Advanced Content), both with 5 Xero connections and unlimited seats.

@@ -74,12 +74,13 @@ const Gen2 = ({ skills = [] }) => {
       <Sec bg={C.warmBg}>
         <div style={{ fontFamily: F, fontSize: 12, fontWeight: 700, color: C.priA, letterSpacing: 3, marginBottom: 6 }}>UPDATE 3 OF 3</div>
         <h2 style={{ fontFamily: F, fontSize: 32, fontWeight: 800, color: C.dark, margin: "0 0 10px" }}>Updated Pricing</h2>
-        <p style={{ fontFamily: F, fontSize: 16, color: C.g, margin: "0 0 36px", maxWidth: 560, lineHeight: 1.65 }}>Simple monthly plans, both including 5 Xero connections.</p>
+        <p style={{ fontFamily: F, fontSize: 16, color: C.g, margin: "0 0 36px", maxWidth: 560, lineHeight: 1.65 }}>Simple monthly plans, both including {PLANS.advanced.connections} Xero connections and <strong style={{ color: C.dark }}>{PLANS.seats.toLowerCase()}</strong>.</p>
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: 24 }}>
           {[{ p: "Data Pull", price: `${money(PLANS.dataPull.price)}` }, { p: "Advanced Content", price: `${money(PLANS.advanced.price)}` }].map((x) =>
           <div key={x.p} style={{ background: C.w, borderRadius: R.xl, padding: 36, border: `1px solid ${C.gL}`, textAlign: "center" }}>
               <h3 style={{ fontFamily: F, fontSize: 20, fontWeight: 700, color: C.dark, margin: "0 0 6px" }}>{x.p}</h3>
-              <div style={{ fontFamily: F, fontSize: 14, color: C.g, marginBottom: 16 }}>5 connections included</div>
+              <div style={{ fontFamily: F, fontSize: 14, color: C.g, marginBottom: 4 }}>{PLANS.advanced.connections} connections included</div>
+              <div style={{ fontFamily: F, fontSize: 15, fontWeight: 800, color: C.dark, marginBottom: 16 }}>{PLANS.seats}</div>
               <div style={{ fontFamily: F, fontSize: 36, fontWeight: 800, color: C.priL }}>{x.price}<span style={{ fontSize: 15, fontWeight: 500, color: C.g }}>/mo</span></div>
             </div>
           )}

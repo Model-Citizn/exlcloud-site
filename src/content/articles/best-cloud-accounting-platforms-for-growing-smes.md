@@ -60,7 +60,7 @@ kind: "guide"
 <h3>What is the best cloud accounting software for a growing Australian SME?</h3>
 <p>Xero is the best all-round choice for most growing Australian SMEs — strong bank feeds, a 1,000+ app ecosystem, and the most extensive advisor network in Australia. For payroll-heavy businesses, MYOB is competitive. For product businesses with US exposure, QuickBooks Online is worth considering.</p>
 <h3>Does Xero scale for multi-entity businesses?</h3>
-<p>Xero handles multiple entities but charges per organisation. Consolidation across entities requires third-party tools. EXL Cloud supports multiple Xero connections (5 included per plan), allowing you to pull all entities into a single Excel workbook for consolidated reporting.</p>
+<p>Xero handles multiple entities but charges per organisation. Consolidation across entities requires third-party tools. EXL Cloud supports multiple Xero connections (5 included per plan, with unlimited seats), allowing you to pull all entities into a single Excel workbook for consolidated reporting.</p>
 <h3>When should an SME move from FreshBooks to Xero?</h3>
 <p>When you hit 10–20 employees, add a second entity, need proper double-entry accounting, or your accountant requests Xero access. FreshBooks is excellent for simple invoicing and time tracking but is not designed for the reporting complexity that comes with growth.</p>
 <h3>How does EXL Cloud work with Xero for growing SMEs?</h3>

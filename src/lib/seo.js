@@ -22,8 +22,8 @@ export const softwareJsonLd = () => ({
   operatingSystem: "Windows",
   description: `Excel add-in connecting Microsoft Excel to Xero accounting software. Pulls live data including trial balance, profit and loss, balance sheet, journals, and account transactions in ${SITE.clicks} clicks.`,
   offers: [
-    { "@type": "Offer", name: "Data Pull Plan", price: PLANS.dataPull.price.toFixed(2), priceCurrency: PLANS.currency, description: `Xero data pull and push. Includes ${PLANS.dataPull.connections} Xero connections.` },
-    { "@type": "Offer", name: "Advanced Content Plan", price: PLANS.advanced.price.toFixed(2), priceCurrency: PLANS.currency, description: `All Data Pull features plus financial models, dashboards, reports, Power BI integration, ${SKILLS_LABEL} Claude AI skills. Includes ${PLANS.advanced.connections} Xero connections.` },
+    { "@type": "Offer", name: "Data Pull Plan", price: PLANS.dataPull.price.toFixed(2), priceCurrency: PLANS.currency, description: `Xero data pull and push. Includes ${PLANS.dataPull.connections} Xero connections and ${PLANS.seats.toLowerCase()}.` },
+    { "@type": "Offer", name: "Advanced Content Plan", price: PLANS.advanced.price.toFixed(2), priceCurrency: PLANS.currency, description: `All Data Pull features plus financial models, dashboards, reports, Power BI integration, ${SKILLS_LABEL} Claude AI skills. Includes ${PLANS.advanced.connections} Xero connections and ${PLANS.seats.toLowerCase()}.` },
   ],
   featureList: `Xero data pull, Xero data push, 3-Way Financial Model, Performance Reports, Cash Flow Scenario Model, Power BI integration, HTML Board Packs, ${SKILLS_LABEL} Claude AI Skills, Dynamic Arrays, LAMBDAs`,
 });

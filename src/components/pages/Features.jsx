@@ -20,7 +20,7 @@ const Features = ({ boardPack }) =>
       </div>
     </section>
     <Sec>
-      <DAB>EXL Cloud offers two product tiers: Data Pull ({money(PLANS.dataPull.price)} AUD/month) for Xero data extraction and push, and Advanced Content ({money(PLANS.advanced.price)} AUD/month) which adds world-class financial models, performance reports, HTML board packs, Power BI integration, and {SKILLS_LABEL} Claude AI-powered skills. Both include 5 Xero connections.</DAB>
+      <DAB>EXL Cloud offers two product tiers: Data Pull ({money(PLANS.dataPull.price)} AUD/month) for Xero data extraction and push, and Advanced Content ({money(PLANS.advanced.price)} AUD/month) which adds world-class financial models, performance reports, HTML board packs, Power BI integration, and {SKILLS_LABEL} Claude AI-powered skills. Both include {PLANS.advanced.connections} Xero connections and <strong>{PLANS.seats.toLowerCase()}</strong>.</DAB>
       <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: 24 }}>
         {[
       ["eye", "Transparent Logic", "Full formula transparency. No black boxes."],

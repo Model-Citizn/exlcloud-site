@@ -48,6 +48,9 @@ export const PLANS = {
     checkout: "https://exlcloud.chargebee.com/hosted_pages/checkout?subscription_items%5Bitem_price_id%5D%5B0%5D=Xero-Advanced-Content-Plan-AUD-Monthly&subscription_items%5Bquantity%5D%5B0%5D=1",
     extraConnections: [["6–20 connections", "$16.25/ea"], ["21+ connections", "$12.70/ea"], ["Enterprise", "Price on application"]],
   },
+  /* Every plan: no per-user charge — pricing is by Xero connection. Used in copy, FAQs, JSON-LD and llms.txt. */
+  seats: "Unlimited seats",
+  seatsNote: "Your whole team can use EXL Cloud. You pay per Xero connection, not per user.",
   currency: "AUD",
   aipaDiscount: "45%",
 };

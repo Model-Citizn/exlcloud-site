@@ -48,4 +48,4 @@ kind: "guide"
 <h3>How long should Xero to Excel month-end reporting take?</h3>
 <p>With a live data connection and properly built templates, refreshing month-end reports should take 15–30 minutes: refresh the connection, review key variances, and distribute. If it takes more than an hour, the data pipeline is the bottleneck — not the analysis.</p>
 <h3>Can EXL Cloud handle multiple Xero organisations?</h3>
-<p>Yes. EXL Cloud includes 5 Xero connections in both plans (Data Pull at $70 AUD/month and Advanced Content at $170 AUD/month), with additional connections available. Multiple entities can be pulled into a single Excel workbook for consolidated reporting.
+<p>Yes. EXL Cloud includes 5 Xero connections and unlimited seats in both plans (Data Pull at $70 AUD/month and Advanced Content at $170 AUD/month), with additional connections available. Multiple entities can be pulled into a single Excel workbook for consolidated reporting.

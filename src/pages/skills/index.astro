@@ -9,7 +9,7 @@ import { faqJsonLd } from "../../lib/seo.js";
 const skills = (await getCollection("skills")).map((s) => s.data).sort((a, b) => a.number - b.number);
 const FAQ = [
   { q: "What is an EXL Cloud AI skill?", a: "A skill is a packaged set of instructions for Anthropic's Claude that is trained on the structure of EXL Cloud workbooks. Load it into Claude and it follows the same method, standards and checks every time — instead of you prompting from scratch." },
-  { q: "Which plan includes the skills?", a: `The skills library is included in the Advanced Content plan (${money(PLANS.advanced.price)} AUD/month, ${PLANS.advanced.connections} Xero connections included).` },
+  { q: "Which plan includes the skills?", a: `The skills library is included in the Advanced Content plan (${money(PLANS.advanced.price)} AUD/month, ${PLANS.advanced.connections} Xero connections and ${PLANS.seats.toLowerCase()} included).` },
   { q: "Do the skills change my workbook without asking?", a: "Skills that build sheets add new, clearly labelled tabs and record what they did in the workbook's change log. Review skills such as the Model Best Practice Benchmark treat the model under review as read-only." },
   { q: "Where can I learn the modelling technique behind the skills?", a: "Each skill page links to the relevant articles on the Model Citizn Knowledge Hub, and the AI-Powered Accountant program on Maven goes deeper on building and reviewing models with Claude." },
 ];

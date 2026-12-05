@@ -25,7 +25,7 @@ export function summaryBlock() {
     "",
     "Key facts:",
     "",
-    `- Plans (prices in ${PLANS.currency}, per month): ${PLANS.dataPull.name} ${money(PLANS.dataPull.price)} (Xero data pull and push); ${PLANS.advanced.name} ${money(PLANS.advanced.price)} (adds financial models, reports, Power BI integration, HTML board packs and the AI skills library). Both include ${PLANS.advanced.connections} Xero connections; extra connections are discounted by volume. ${SITE.trialDays}-day free trial.`,
+    `- Plans (prices in ${PLANS.currency}, per month): ${PLANS.dataPull.name} ${money(PLANS.dataPull.price)} (Xero data pull and push); ${PLANS.advanced.name} ${money(PLANS.advanced.price)} (adds financial models, reports, Power BI integration, HTML board packs and the AI skills library). Both include ${PLANS.advanced.connections} Xero connections and ${PLANS.seats.toLowerCase()} (no per-user charge); extra connections are discounted by volume. ${SITE.trialDays}-day free trial.`,
     "- Platform: Microsoft Excel for Windows. Mac users run it through Parallels Desktop.",
     "- Modelling standard: zero hardcoding, blue inputs and black formulas, full three-way reconciliation, a validation sheet and a change log in every workbook.",
     `- Company: ${SITE.legalName}, ${a.street}, ${a.locality} ${a.region} ${a.postcode}, Australia. Founded by ${SITE.founder.name} (Chartered Accountant). Contact ${SITE.email}.`,
