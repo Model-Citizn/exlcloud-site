@@ -7,7 +7,7 @@ import { SBarChart, SAreaChart, SLineChart, SPieChart, SHBarChart, Icon, Counter
 export const FAQ = [
     { q: "What data can EXL Cloud pull from Xero?", a: "EXL Cloud pulls trial balance, profit and loss, balance sheet, account transactions, FX rates, named budgets, chart of accounts, journals, invoices, and bills." },
     { q: "Can EXL Cloud push data back to Xero?", a: "Yes. With the Data Push feature, you can push manual journals, bank transactions, invoices, bills, and chart of accounts updates from Excel back to Xero." },
-    { q: "What financial models are included?", a: "The Advanced Content plan includes a 3-Way Driver-Based Financial Model, Performance Report, 1-Way Cash Flow Scenario Model, 1-Way Profit Performance Model, Positions & Returns, Human Capital Model, R&D Template, and more." },
+    { q: "What financial models are included?", a: "The Advanced Content plan includes a 3-Way Driver-Based Financial Model, 1-Way Cash Flow Scenario Model, 1-Way Profit Performance Model, Human Capital Model, R&D Template, and more. The Performance Report, Positions & Returns and the Insights dashboards are in the Data Pull plan, so both plans include them." },
     { q: "Does EXL Cloud integrate with Power BI?", a: "Yes. EXL Cloud workbooks use Dynamic Arrays and structured tables that connect directly with Power BI for interactive dashboards and data visualisation." }];
 
 /* ═══ FEATURES ═══ */
@@ -20,7 +20,7 @@ const Features = ({ boardPack }) =>
       </div>
     </section>
     <Sec>
-      <DAB>EXL Cloud offers two product tiers: Data Pull ({money(PLANS.dataPull.price)} AUD/month) for Xero data extraction and push, and Advanced Content ({money(PLANS.advanced.price)} AUD/month) which adds world-class financial models, performance reports, HTML board packs, Power BI integration, and {SKILLS_LABEL} Claude AI-powered skills. Both include {PLANS.advanced.connections} Xero connections and <strong>{PLANS.seats.toLowerCase()}</strong>.</DAB>
+      <DAB>EXL Cloud offers two product tiers: Data Pull ({money(PLANS.dataPull.price)} AUD/month) for Xero data extraction and push plus the Insights dashboards, Performance Reports and Positions & Returns, and Advanced Content ({money(PLANS.advanced.price)} AUD/month) which adds world-class financial models, scenario models, HTML board packs, Power BI integration, and {SKILLS_LABEL} Claude AI-powered skills. Both include {PLANS.advanced.connections} Xero connections and <strong>{PLANS.seats.toLowerCase()}</strong>.</DAB>
       <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: 24 }}>
         {[
       ["eye", "Transparent Logic", "Full formula transparency. No black boxes."],
