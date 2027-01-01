@@ -39,7 +39,9 @@ const ld = {
 ---
 <BaseLayout title={`${a.title} | EXL Cloud Articles`} description={clip(a.excerpt)} canonical={a.canonical} ogType="article" ogImage={hasImg ? img : undefined}
   jsonLd={[ld, breadcrumbJsonLd([["Home", "/"], ["Articles", "/articles"], [a.title, `/articles/${article.id}`]])]}>
-  <section style={{ background: `linear-gradient(170deg, ${C.dark}, ${C.pri})`, padding: "80px 24px 50px" }}>
+  <section class={hasImg ? "art-hero" : undefined} style={hasImg
+    ? { backgroundColor: C.dark, backgroundImage: `url(${img})`, padding: "80px 24px 50px" }
+    : { background: `linear-gradient(170deg, ${C.dark}, ${C.pri})`, padding: "80px 24px 50px" }}>
     <div style={{ maxWidth: "800px", margin: "0 auto" }}>
       <a href="/articles" style={{ fontFamily: F, fontSize: "14px", color: C.mint, display: "inline-flex", alignItems: "center", gap: "8px", marginBottom: "28px" }}>← Back to Articles</a>
       <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", marginBottom: "16px" }}>
@@ -100,3 +102,17 @@ const ld = {
     </div>
   </section>
 </BaseLayout>
+
+<style>
+  /* Article header: the right-hand part of the article's cover image sits behind a dark-green shade.
+     The cover's own headline (left third of the image) is pushed out of view so it never doubles up with the page title. */
+  .art-hero { position: relative; isolation: isolate; background-repeat: no-repeat; background-size: 170% auto; background-position: right center; }
+  .art-hero::before {
+    content: ""; position: absolute; inset: 0; z-index: -1;
+    background: linear-gradient(90deg, rgba(11,31,23,0.96) 0%, rgba(11,31,23,0.86) 40%, rgba(11,31,23,0.55) 72%, rgba(11,31,23,0.3) 100%);
+  }
+  @media (max-width: 768px) {
+    .art-hero { background-size: cover; background-position: 85% center; }
+    .art-hero::before { background: linear-gradient(180deg, rgba(11,31,23,0.82) 0%, rgba(11,31,23,0.94) 100%); }
+  }
+</style>
