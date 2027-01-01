@@ -6,7 +6,7 @@ import { SBarChart, SAreaChart, SLineChart, SPieChart, SHBarChart, Icon, Counter
 /* FAQ items — rendered below and emitted as FAQPage JSON-LD by the .astro page */
 export const FAQ = [
     { q: "How many users can use EXL Cloud?", a: `${PLANS.seats} on every plan. ${PLANS.seatsNote}` },
-    { q: "What is the difference between Data Pull and Advanced Content?", a: `Data Pull (${money(PLANS.dataPull.price)}/month) covers Xero data extraction and push capabilities — P&L, BS, TB, transactions, journals. Advanced Content (${money(PLANS.advanced.price)}/month) includes everything in Data Pull plus world-class financial models, performance reports, scenario models, HTML board packs, Power BI integration, ${SKILLS_LABEL} Claude AI skills, and a 45% discount on the AI-Powered Accountant program.` },
+    { q: "What is the difference between Data Pull and Advanced Content?", a: `Data Pull (${money(PLANS.dataPull.price)}/month) covers Xero data extraction and push capabilities — P&L, BS, TB, transactions, journals. Advanced Content (${money(PLANS.advanced.price)}/month) includes everything in Data Pull plus world-class financial models, performance reports, scenario models, HTML board packs, Power BI integration, ${SKILLS_LABEL} Claude AI skills, and a 45% discount on the AI-Powered Accountant program. From Gen 3, the Data Pull plan also includes the Profit & Loss, Trial Balance, Accounts Receivable and Accounts Payable Insights dashboards, Performance Reports and Positions & Returns.` },
     { q: "How much do additional Xero connections cost?", a: "Data Pull: 6-10 at $7.50/ea, 11-20 at $6.80/ea, 21+ at $6.00/ea. Advanced Content: 6-20 at $16.25/ea, 21+ at $12.70/ea. Enterprise pricing is available on application." },
     { q: "Are prices in AUD or USD?", a: "All prices are in Australian Dollars (AUD)." }];
 
@@ -30,7 +30,7 @@ const Pricing = () =>
           <div style={{ fontFamily: F, fontSize: 15, fontWeight: 800, color: C.dark, marginBottom: 24 }}>{PLANS.seats}</div>
           <div><Btn href={PLANS.dataPull.checkout} style={{ width: "100%" }}>Sign Up</Btn></div>
           <div style={{ marginTop: 24 }}>
-            {[PLANS.seats, "Xero data pull & push", "Clean P&L, BS, TB data pulls", "Account transactions", "FX rates & named budgets", "Gen 2 workbooks"].map((f) =>
+            {[PLANS.seats, "Xero data pull & push", "Clean P&L, BS, TB data pulls", "Account transactions", "FX rates & named budgets", "Gen 2 workbooks", "From Gen 3: dashboards & reports"].map((f) =>
           <div key={f} style={{ fontFamily: F, fontSize: 14, color: C.gD, padding: "9px 0", borderBottom: `1px solid ${C.gL}`, display: "flex", gap: 10, alignItems: "center" }}><Icon name="check" size={16} color={C.priA} />{f === PLANS.seats ? <strong style={{ color: C.dark }}>{f}</strong> : f}</div>
           )}
           </div>
